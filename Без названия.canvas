@@ -1,0 +1,7 @@
+{
+	"nodes":[
+		{"id":"b4e009ed299c6678","x":-220,"y":-220,"width":400,"height":400,"type":"file","file":"Тестовый список.md"},
+		{"id":"dda722d9c4739ec2","x":-145,"y":-340,"width":250,"height":60,"type":"text","text":"sdgdssdg"}
+	],
+	"edges":[]
+}
